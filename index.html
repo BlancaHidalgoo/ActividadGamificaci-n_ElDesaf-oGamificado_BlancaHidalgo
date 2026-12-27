@@ -701,9 +701,8 @@
         box.innerHTML = `
             <span class="progress-badge">${item.label} — Escena ${j3Idx + 1} de ${j3Data.length}</span>
             <div class="scene-box">
-                <div class="scene-emoji">${item.emoji}</div>
                 <div class="scene-text" style="margin-bottom:0.75rem;">${item.label}</div>
-                <video controls style="width:100%; max-width:560px; border-radius:8px; background:#000; outline:none;" preload="metadata">
+                <video autoplay loop muted playsinline controls style="width:100%; max-width:560px; border-radius:8px; background:#000; outline:none;" preload="auto">
                     <source src="${item.file}" type="video/mp4">
                     <source src="${item.file}">
                     Tu navegador no puede reproducir ${item.file}.
